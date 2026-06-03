@@ -1,0 +1,110 @@
+.editor-content table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+    background: transparent;
+    position: relative;
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+.editor-content td, .editor-content th {
+    border: 1px solid #e2e8f0;
+    padding: 1.25rem;
+    min-width: 80px;
+    transition: background 0.2s;
+    position: relative;
+}
+.editor-content tr:hover td { background-color: rgba(248, 250, 252, 0.8); }
+.editor-content h1 { font-size: 3rem; font-weight: 800; line-height: 1.2; margin-bottom: 2rem; color: #0f172a; }
+.editor-content h2 { font-size: 2.25rem; font-weight: 700; line-height: 1.3; margin-bottom: 1.5rem; color: #1e293b; }
+.editor-content h3 { font-size: 1.75rem; font-weight: 600; line-height: 1.4; margin-bottom: 1.5rem; color: #2d3748; }
+.editor-content h4 { font-size: 1.4rem; font-weight: 600; line-height: 1.4; margin-bottom: 1.25rem; color: #334155; }
+.editor-content h5 { font-size: 1.2rem; font-weight: 600; line-height: 1.4; margin-bottom: 1rem; color: #475569; }
+.editor-content h6 { font-size: 1.1rem; font-weight: 600; line-height: 1.4; margin-bottom: 1rem; color: #64748b; }
+.editor-content p { margin-bottom: 1.5rem; }
+/* Top-level lists */
+.editor-content ul { list-style-type: disc !important; margin-left: 2rem !important; margin-bottom: 1.5rem !important; padding-left: 1rem !important; }
+.editor-content ol { list-style-type: decimal !important; margin-left: 2rem !important; margin-bottom: 1.5rem !important; padding-left: 1rem !important; }
+
+/* Nested list items — level 2 */
+.editor-content ul ul,
+.editor-content ol ul { list-style-type: circle; margin-left: 1.5rem; margin-bottom: 0; }
+.editor-content ul ol,
+.editor-content ol ol { list-style-type: lower-alpha; margin-left: 1.5rem; margin-bottom: 0; }
+
+/* Nested list items — level 3+ */
+.editor-content ul ul ul,
+.editor-content ol ul ul,
+.editor-content ol ol ul,
+.editor-content ul ol ul { list-style-type: square; margin-left: 1.5rem; margin-bottom: 0; }
+.editor-content ul ul ol,
+.editor-content ol ul ol,
+.editor-content ol ol ol,
+.editor-content ul ol ol { list-style-type: lower-roman; margin-left: 1.5rem; margin-bottom: 0; }
+
+.editor-content li { margin-bottom: 0.25rem; padding-left: 0.25rem; }
+.editor-content blockquote {
+    border-left: 4px solid #94a3b8;
+    padding-left: 1.5rem;
+    margin: 1.5rem 0;
+    font-style: italic;
+    color: #4b5563;
+}
+.editor-content pre {
+    background: #1a1a1a;
+    color: #d4d4d4;
+    padding: 1rem;
+    border-radius: 1rem;
+    font-family: monospace;
+    overflow-x: auto;
+}
+.editor-content hr { margin: 2rem 0; border: 0; border-top: 2px dashed #e2e8f0; }
+.editor-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 1.5rem;
+    margin: 2rem 0;
+    display: inline-block;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+.editor-content img:hover { transform: scale(1.005); }
+.editor-content a {
+    color: #64748b;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    font-weight: 700;
+    cursor: pointer !important;
+}
+.editor-content a * {
+    cursor: pointer !important;
+}
+
+/* Control pressed link hover style */
+.editor-content.ctrl-pressed a,
+.editor-content.ctrl-pressed a * {
+    cursor: pointer !important;
+    color: #2563eb !important;
+}
+
+.editor-content {
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 transparent;
+}
+.editor-content::-webkit-scrollbar { width: 6px; height: 6px; }
+.editor-content::-webkit-scrollbar-track { background: transparent; }
+.editor-content::-webkit-scrollbar-thumb { background: #e2e8f0; border-radius: 10px; }
+.editor-content::-webkit-scrollbar-thumb:hover { background: #cbd5e1; }
+
+@media (max-width: 768px) {
+    .editor-content { padding: 1.5rem !important; font-size: 15px !important; line-height: 1.6 !important; }
+    .editor-content h1 { font-size: 2rem !important; margin-bottom: 1rem !important; }
+    .editor-content h2 { font-size: 1.75rem !important; margin-bottom: 1rem !important; }
+    .editor-content h3 { font-size: 1.5rem !important; margin-bottom: 1rem !important; }
+    .editor-content ul, .editor-content ol { margin-left: 1.75rem !important; }
+    .editor-content td, .editor-content th { padding: 0.75rem !important; }
+}
+@media (max-width: 640px) {
+    .editor-content { padding: 1rem !important; font-size: 14px !important; }
+}
